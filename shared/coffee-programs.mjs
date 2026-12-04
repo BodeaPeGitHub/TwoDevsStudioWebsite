@@ -1,5 +1,10 @@
 // Public brand metadata only. Credentials and customer data never belong here.
 export const coffeePrograms = {
+  kune: {
+    slug: 'kune', brand: 'KUNE', name: 'Kune Coffee Club', envPrefix: 'KUNE', accountPrefix: 'KUNE',
+    threshold: 7, background: '#303030', ink: '#F6F2E9', accent: '#D5B895',
+    tagline: 'IULIUS MALL · CLUJ', artwork: 'kune-card-v1.svg', walletArtVersion: 'v1', walletHeroFilePrefix: 'wallet-stamps',
+  },
   acadeea: {
     slug: 'acadeea', brand: 'Acadeea', name: 'Acadeea Club', envPrefix: 'ACADEEA', accountPrefix: 'ACADEEA',
     threshold: 7, background: '#FFF2E3', ink: '#603615', accent: '#95613E',

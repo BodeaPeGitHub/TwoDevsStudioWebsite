@@ -35,12 +35,12 @@ export function walletClassDesign(assetOrigin, brand = program()) {
       } },
     ] } },
   };
-  if (brand.slug === 'acadeea') {
+  if (brand.slug === 'acadeea' || brand.slug === 'kune') {
     // One concise progress label avoids the tall "Cafele adunate / PRAG
     // RECOMPENSĂ" heading above the artwork in the web pass viewer.
     result.classTemplateInfo.cardTemplateOverride.cardRowTemplateInfos = [{
       twoItems: {
-        startItem: field("object.textModulesData['acadeea-progress']"),
+        startItem: field(`object.textModulesData['${brand.slug}-progress']`),
         endItem: field('object.secondaryLoyaltyPoints.balance'),
       },
     }];
