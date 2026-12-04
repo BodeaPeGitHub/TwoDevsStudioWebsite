@@ -13,7 +13,7 @@
 .coffee-app.acadeea-app .coffee-card{transform:none;border-radius:18px}
 .coffee-app.acadeea-app .coffee-card-values{background:#fff8f0}
 .coffee-app.acadeea-app .coffee-wordmark img{width:138px}
-.coffee-app.kune-app{--ib-blue:#303030;--ib-dark:#303030;--ib-cream:#9eb49f;--ib-border:#78967a;--ib-muted:#344b36;--coffee-hover:#49443f}
+.coffee-app.kune-app{--ib-blue:#303030;--ib-dark:#303030;--ib-cream:#f7f6f2;--ib-border:#78967a;--ib-muted:#344b36;--coffee-hover:#49443f}
 .coffee-app.kune-app .coffee-enrollment-content{max-width:460px}
 .coffee-app.kune-app .coffee-brand-logo{display:none}
 .coffee-app.kune-app .coffee-card{transform:none;border-radius:18px;background:#9eb49f;color:#303030;border-color:#78967a}
