@@ -13,12 +13,12 @@
 .coffee-app.acadeea-app .coffee-card{transform:none;border-radius:18px}
 .coffee-app.acadeea-app .coffee-card-values{background:#fff8f0}
 .coffee-app.acadeea-app .coffee-wordmark img{width:138px}
-.coffee-app.kune-app{--ib-blue:#303030;--ib-dark:#303030;--ib-cream:#f6f2e9;--ib-border:#ded8cd;--ib-muted:#716b63;--coffee-hover:#49443f}
+.coffee-app.kune-app{--ib-blue:#303030;--ib-dark:#303030;--ib-cream:#9eb49f;--ib-border:#78967a;--ib-muted:#344b36;--coffee-hover:#49443f}
 .coffee-app.kune-app .coffee-enrollment-content{max-width:460px}
 .coffee-app.kune-app .coffee-brand-logo{display:none}
-.coffee-app.kune-app .coffee-card{transform:none;border-radius:18px;background:#303030;color:#f6f2e9;border-color:#49443f}
-.coffee-app.kune-app .coffee-card-values{background:#303030;border-color:#57534d}
-.coffee-app.kune-app .coffee-card-foot{color:#d5b895}
+.coffee-app.kune-app .coffee-card{transform:none;border-radius:18px;background:#9eb49f;color:#303030;border-color:#78967a}
+.coffee-app.kune-app .coffee-card-values{background:#9eb49f;border-color:#78967a}
+.coffee-app.kune-app .coffee-card-foot{color:#303030}
 .coffee-app.coffee-enrollment{background:var(--ib-cream)}
 .coffee-app .coffee-card{background:var(--ib-cream);color:var(--ib-dark);border:1px solid var(--ib-border);box-shadow:0 18px 42px #33221118}
 .coffee-app .coffee-card-values{padding:15px 22px 21px;border-top:1px solid var(--ib-border)}

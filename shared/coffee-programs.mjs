@@ -2,8 +2,8 @@
 export const coffeePrograms = {
   kune: {
     slug: 'kune', brand: 'KUNE', name: 'Kune Coffee Club', envPrefix: 'KUNE', accountPrefix: 'KUNE',
-    threshold: 7, background: '#303030', ink: '#F6F2E9', accent: '#D5B895',
-    tagline: 'IULIUS MALL · CLUJ', artwork: 'kune-card-v1.svg', walletArtVersion: 'v1', walletHeroFilePrefix: 'wallet-stamps',
+    threshold: 7, background: '#9EB49F', ink: '#303030', accent: '#1D1D1B',
+    tagline: 'IULIUS MALL · CLUJ', artwork: 'kune-card-v2.svg', walletArtVersion: 'v2', walletHeroFilePrefix: 'wallet-stamps',
   },
   acadeea: {
     slug: 'acadeea', brand: 'Acadeea', name: 'Acadeea Club', envPrefix: 'ACADEEA', accountPrefix: 'ACADEEA',
